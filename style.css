@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+background-size: cover; 
+    background-image: url(Assets/pixabay1.jpg);
+}
+.ball{
+    display: flex;
+    justify-content: center;
+}
+.ball img{
+    height: 100px;
+    width: 100px;
+    background-color: #ccff00;
+    border-radius: 50%;
+    animation: bounce 4s infinite ease-in-out;
+    position: absolute;
+
+}
+
+@keyframes bounce {
+    0%{top: 0px;}
+    50%{top:493px;}
+    100%{top:0px;}
+}
+.bat{
+    display: flex;
+    align-items: center;
+    height: 98vh;
+}
+.bat img{
+height: 110px;
+width: 110px;
+border-radius: 20px;
+position:absolute;
+animation: bat 4s infinite ease-in-out;
+}
+@keyframes bat {
+    0%{left: 0px;}
+    50%{left: 1166px;}
+    100%{left: 0px;}
+}
